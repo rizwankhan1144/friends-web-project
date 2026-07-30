@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends</title>
+    <link rel="icon" href="images/friendslogo.png" type="logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="friends.css">
+
+</head>
+
+
+
+
+
+<body>
+    <header>
+        <div class="mainheaderdiv">
+            <!-- Side Menu Button -->
+            <div class="sidemenuimgdiv" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <!-- Dropdown Menu -->
+            <div class="dropdown-menu" id="dropdownMenu">
+
+                <div class="theme-section">
+                    <button id="lightMode">
+                        <i class="fa-solid fa-sun"></i> Light Mode
+                    </button>
+
+                    <button id="darkMode">
+                        <i class="fa-solid fa-moon"></i> Dark Mode
+                    </button>
+                </div>
+
+                <hr>
+
+                <a href="#about">
+                    <i class="fa-solid fa-circle-info"></i>
+                    About Us
+                </a>
+
+                <a href="#contact">
+                    <i class="fa-solid fa-phone"></i>
+                    Contact Us
+                </a>
+
+                <a href="#location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Location
+                </a>
+
+            </div>
+            <div class="friendslogodiv">
+                <img src="images/friends.png">
+            </div>
+
+            <div class="middleheader">
+                <nav>
+                    <a href="">Home</a>
+                    <a href="">Menu</a>
+                    <a href="">Offers</a>
+                    <a href="">Rewards</a>
+
+                </nav>
+
+            </div>
+
+            <div class="searchdiv">
+                <button class="searchicon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <div>
+                    <input type="text" name="searching" id="search" placeholder="Search Fast Food......">
+                </div>
+            </div>
+
+
+
+
+
+
+
+
+
+            <div class="addtocartdiv" id="addToCartIcon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-badge" id="cartCount">0</span>
+
+                <div class="cart-dropdown" id="cartDropdown">
+
+                    <div class="cart-dropdown-header">
+                        <h3>Your Cart</h3>
+                    </div>
+
+                    <div class="cart-items" id="cartItemsList"></div>
+
+                    <p class="cart-empty" id="cartEmptyMsg">Your cart is empty</p>
+
+                    <div class="cart-footer" id="cartFooter">
+                        <div class="cart-total">Total: Rs. <span id="cartTotal">0</span></div>
+                        <button id="cartCheckoutBtn">Buy All</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="loginbuttondiv">
+
+                <button id="loginBtn" class="login-btn">LOGIN</button>
+
+                <div id="userAvatar" class="user-avatar" style="display:none;" title="Click to logout">
+                    <span id="avatarLetter"></span>
+                </div>
+
+            </div>
+
+            <!-- Login Modal -->
+            <div id="loginModal" class="login-modal">
+
+                <div class="login-box">
+
+                    <span class="close-btn" id="closeLogin">&times;</span>
+
+                    <h2>Welcome Back</h2>
+                    <p>Sign in to your account</p>
+
+                    <form id="loginForm">
+
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Password</label>
+                            <input type="password" id="password" placeholder="Minimum 8 characters" required>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Login
+                        </button>
+
+                        <p id="message"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </header>
+    <main>
+        <section class="bannersection">
+            <div class="banner-slider" id="bannerSlider">
+                <img src="images/friendsbanner.png" alt="Banner 1" class="banner-img active">
+                <img src="images/friendsbanner.png" alt="Banner 2" class="banner-img">
+                <img src="images/friendsbanner.png" alt="Banner 3" class="banner-img">
+            </div>
+            <div class="banner-dots" id="bannerDots"></div>
+        </section>
+
+
+        <section class="menusection">
+    <h1>EXPLORE MENU</h1>
+
+    <div class="menusectionfirstdiv">
+
+        <div class="menu-item" data-name="Crunch Burgers" data-price="650">
+            <img src="images/1.png" alt="friendmenu1">
+            <h2>Crunch Burgers</h2>
+        </div>
+
+        <div class="menu-item" data-name="Mighty Zinger" data-price="750">
+            <img src="images/2.png" alt="friendmenu2">
+            <h2>Mighty Zinger</h2>
+        </div>
+
+        <div class="menu-item" data-name="Patty Burger" data-price="550">
+            <img src="images/3.png" alt="friendmenu3">
+            <h2>Patty Burger</h2>
+        </div>
+
+        <div class="menu-item" data-name="Burgers Combo" data-price="1200">
+            <img src="images/4.png" alt="friendmenu4">
+            <h2>Burgers Combo</h2>
+        </div>
+
+        <div class="menu-item" data-name="Wings & Burgers" data-price="1400">
+            <img src="images/5.png" alt="friendmenu5">
+            <h2>Wings & Burgers</h2>
+        </div>
+
+        <div class="menu-item" data-name="Combo" data-price="950">
+            <img src="images/7gf.png" alt="friendmenu6">
+            <h2>Combo</h2>
+        </div>
+
+        <div class="menu-item" data-name="Chicken Pack" data-price="1600">
+            <img src="images/gg.png" alt="friendmenu7">
+            <h2>Chicken Pack</h2>
+        </div>
+
+        <div class="menu-item" data-name="Burger Combo Pack" data-price="1800">
+            <img src="images/hgf.png" alt="friendmenu8">
+            <h2>Burger Combo Pack</h2>
+        </div>
+
+    </div>
+
+    <!-- Popup -->
+
+    <div class="menu-popup" id="menuPopup">
+
+        <div class="popup-box">
+
+            <span class="close-popup">&times;</span>
+
+            <img id="popupImg">
+
+            <h2 id="popupName"></h2>
+
+            <h3>Rs. <span id="popupPrice"></span></h3>
+
+            <div class="popup-buttons">
+                <button id="addCartBtn">Add To Cart</button>
+                <button id="buyBtn">Buy Now</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+        </section>
+        <section class="locationsection">
+            <h2>OUR LOCATION</h2>
+            <div class="locationsectiondiv">
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d246.47775262489287!2d72.7227726106451!3d33.781432846522286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfa70000e7d70d%3A0x80ad2b1277354750!2sFriends%20Fries%20and%20fast%20food!5e0!3m2!1sen!2s!4v1782562841174!5m2!1sen!2s"
+                    allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+                <aside class="reviewaside">
+                    <h2>Be The First To Review</h2>
+                    <form class="reviewform" id="reviewForm">
+                        <label>Your Rating<span>*</span></label>
+                        <div class="rating">
+                            <input type="radio" id="star5" name="rating" value="5">
+                            <label for="star5" title="5 stars">★</label>
+                            <input type="radio" id="star4" name="rating" value="4">
+                            <label for="star4" title="4 stars">★</label>
+                            <input type="radio" id="star3" name="rating" value="3">
+                            <label for="star3" title="3 stars">★</label>
+                            <input type="radio" id="star2" name="rating" value="2">
+                            <label for="star2" title="2 stars">★</label>
+                            <input type="radio" id="star1" name="rating" value="1">
+                            <label for="star1" title="1 star">★</label>
+                        </div>
+                        <textarea id="review" rows="6" placeholder="Write your review here..." required></textarea>
+                        <button type="submit">Submit Review</button>
+                        <p id="reviewMessage"></p>
+                    </form>
+                </aside>
+
+            </div>
+        </section>
+
+
+
+    </main>
+    <footer class="footer">
+        <div class="footermaindiv">
+
+            <div class="footerlogo">
+                <img src="images/friends.png" alt="friendsfooter">
+            </div>
+
+            <div class="footernavpagesmaindiv">
+                <h2>Quick Links</h2>
+                <div class="footernavpages">
+                    <a href="" target="_blank">Contact Us</a>
+                    <a href="">About Us</a>
+                    <a href="">Delivery Policy</a>
+                </div>
+            </div>
+
+            <div class="navlinksdiv">
+                <h2>Why us</h2>
+                <h3>We serve fresh, delicious, and high-quality fast food made with carefully selected ingredients.
+                    Every meal is prepared with care to deliver great taste, fast service, and complete customer
+                    satisfaction.</h3>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-tiktok"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            © 2025 Friends Fries & Fast Food. All rights reserved.
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+
+</html>
